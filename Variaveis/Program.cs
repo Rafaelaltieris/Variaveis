@@ -31,3 +31,5 @@ Console.WriteLine("O " + nome + " tem " + idade + " anos.");
 // Utilizando \n para pular uma linha
 // Semelhante ao <br> do HTML que já utilizamos
 Console.WriteLine($"\n O valor de pi é: {pi}");
+
+Console.WriteLine($"Nome: {nome}\nIdade: {idade}\nAltura: {altura}\nPreço: {preco}\nSaldo: {saldo}\nEstudante: {estudante}\nGênero: {genero}");
